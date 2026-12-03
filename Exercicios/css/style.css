@@ -1,0 +1,14 @@
+.btnsalvar {
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 7px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+table{
+    margin-top: 50px;
+}

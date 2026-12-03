@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/Exercicios/css/style.css">
+    <script src="/Exercicios/js/script.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <section>
+        <form class="formcad">
+            <h1>Cadastro do aluno</h1>
+            <hr>
+            <label for="nome">Nome:</label>
+            <input type="text" name="nome" id="nome">
+            <label for="nota">Nota trabalho:</label>
+            <input type="number" name="nota" id="nota">
+            <label for="notaProva">Nota prova:</label>
+            <input type="number" name="notaProva" id="notaProva">
+            <button onclick="salvarDados()" type="submit"  class="btnsalvar separacao ">Salvar</button>
+        </form>
+    </section>
+    <section>
+        <table id="tabTrabalho" border="1px">
+            <thead> 
+                <tr>
+                    <th>Nome</th>
+                    <th>Trabalho</th>
+                    <th>Prova</th>
+                    <th>Média</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="insercao">
+                <tr>
+                    <td>Lucas</td>
+                    <td>10</td>
+                    <td>10</td>
+                    <td>10</td>
+                    <td><button>Excluir</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html>
