@@ -12,6 +12,11 @@ form.addEventListener("submit", function (event){
 
     const inserir = document.getElementById("insercao");
 
+    if(notaTrabalho < 0 || notaProva < 0 ){
+        alert("O número não pode se negativo");
+        return;
+    }
+
     if (nome === "" || notaTrabalho === "" || notaProva === ""){
         alert("Campo vazio, Preencha por favor!!");
         return;
