@@ -12,8 +12,13 @@ form.addEventListener("submit", function (event){
 
     const inserir = document.getElementById("insercao");
 
-    if(notaTrabalho < 0 || notaProva < 0 ){
-        alert("O número não pode se negativo");
+    if(notaTrabalho < 0 || notaTrabalho > 10 ){
+        alert("Número inválido!!");
+        return;
+    }
+
+    if(notaProva < 0 || notaProva > 10){
+        alert("Número inválido!!");
         return;
     }
 
