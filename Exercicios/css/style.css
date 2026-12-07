@@ -12,3 +12,25 @@
 table{
     margin-top: 50px;
 }
+
+input{
+    width: 100px;
+    height: 15px;
+    border-radius: 5px;
+
+}
+td{
+    width: 200px;
+    text-align: center;
+}
+
+.btnsalvar{
+    height: 30px;
+}
+button{
+    color: rgb(250, 250, 250);
+    background-color: red;
+    border-radius: 5px;
+    width: 100px;
+    height: 20px;
+}

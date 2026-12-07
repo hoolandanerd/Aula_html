@@ -23,7 +23,7 @@ function salvarDados (){
     td2.innerText = notaTrabalho;
     td3.innerText = notaProva;
     td4.innerText = media
-    td5.innerHTML = '<button onclick="Excluir(this)">Excluir</button>';
+    td5.innerHTML = '<button class="btn1" onclick="Excluir(this)">Excluir</button>';
    
 
     // APPEND COLOCA UM ELEMENTO DENTRO DE OUTRO ELEMENTO
